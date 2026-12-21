@@ -1,0 +1,13 @@
+{
+    "name": "openai",
+    "version": "1.0.0",
+    "private": true,
+    "config": {
+        "sources": "https://github.com/openai/skills"
+    },
+    "publishConfig": {
+        "skills" :[
+            "define-goal"
+        ]
+    }
+}
