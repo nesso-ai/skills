@@ -7,6 +7,14 @@
     },
     "publishConfig": {
         "skills" :[
+            "algorithmic-art",
+            "canvas-design",
+            "docx",
+            "frontend-design",
+            "internal-comms",
+            "pptx",
+            "xlsx"
+
         ]
     }
 }
